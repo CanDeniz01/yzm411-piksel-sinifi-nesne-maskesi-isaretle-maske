@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yzm411-pedestrian-seg"
+version = "0.1.0"
+description = "YZM 411 Bilgisayarli Goru Grup 7 - Uc Bolutleme Yaklasimi Ortak Altyapisi"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24.0",
+    "pillow>=10.0.0",
+    "matplotlib>=3.7.0",
+    "torch>=2.1.0",
+    "torchvision>=0.16.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

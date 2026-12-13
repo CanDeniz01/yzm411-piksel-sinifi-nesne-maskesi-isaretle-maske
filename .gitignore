@@ -1,0 +1,20 @@
+# Raw dataset (download via `python scripts/01_download_data.py` - see copyright terms in README.md)
+data/PennFudanPed/
+data/PennFudanPed.zip
+
+# Python / IDE / OS
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Model weights / large checkpoints
+*.pth
+*.pt
+*.ckpt
+*.safetensors

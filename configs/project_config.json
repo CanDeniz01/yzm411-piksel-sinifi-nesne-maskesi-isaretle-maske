@@ -1,0 +1,31 @@
+{
+  "project_name": "YZM411-Grup7-Segmentation-Benchmark",
+  "course": "YZM 411 Bilgisayarlı Görü (2026-2027 Güz)",
+  "dataset": {
+    "name": "Penn-Fudan Database for Pedestrian Detection and Segmentation",
+    "url": "https://www.cis.upenn.edu/~jshi/ped_html/",
+    "zip_url": "https://www.cis.upenn.edu/~jshi/ped_html/PennFudanPed.zip",
+    "root_dir": "data/PennFudanPed"
+  },
+  "split": {
+    "seed": 42,
+    "dev_count": 50,
+    "control_count": 120,
+    "dev_file": "splits/dev_50.txt",
+    "control_file": "splits/control_120.txt",
+    "splits_json": "splits/splits.json",
+    "manifest_csv": "splits/dataset_manifest.csv"
+  },
+  "evaluation": {
+    "instance_match_iou_threshold": 0.5,
+    "overlap_box_iou_threshold": 0.2,
+    "default_mask_threshold": 0.5
+  },
+  "experiments": {
+    "D1_mask_thresholds": [0.3, 0.5, 0.7],
+    "D2_sam_prompts": ["1_point", "3_points", "box"],
+    "D3_semantic_long_edges": [400, 800, 1200],
+    "D4_semantic_models": ["fcn_resnet50", "deeplabv3_resnet50", "lraspp_mobilenet_v3_large"],
+    "D5_score_thresholds": [0.3, 0.5, 0.8]
+  }
+}
