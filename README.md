@@ -96,3 +96,14 @@ sample = ctrl_ds[0]
 - Her deneyde **yalnızca ilgili değişken** değiştirilmelidir; diğer ayarlar sabit tutulmalıdır.
 - Örtüşen yayalar için (`box IoU > 0.2`, kontrol kümesinde `10` çift) üç yöntemin IoU sonucu ayrıca raporlanmalıdır.
 - Detaylı veri doğrulama sonuçları ve **veri seti kullanım koşulu** için [reports/dataset_validation_report.md](reports/dataset_validation_report.md) dosyasına bakın.
+
+---
+
+## 5. Tamamlanan Deneyler ve Raporlar
+
+- **1. Kişi (Veri & Doğrulama):** [reports/dataset_validation_report.md](reports/dataset_validation_report.md)
+- **2. Kişi (Semantik – D3, D4, H2):** [experiments/02_semantic/README.md](experiments/02_semantic/README.md)
+- **3. Kişi (Mask R-CNN – D1, D5, FP/FN):** [experiments/03_instance_maskrcnn/README.md](experiments/03_instance_maskrcnn/README.md)
+- **4. Kişi (SAM – D2, H3, H4):** [experiments/04_prompt_sam/README.md](experiments/04_prompt_sam/README.md)
+- **Adım 5 – 3 Yöntem Ortak Örtüşme Tablosu:** [results/overlap_comparison__control.md](results/overlap_comparison__control.md)
+- **Üç Yöntemin Genel Karşılaştırma Raporu:** [reports/general_comparison_report.md](reports/general_comparison_report.md) (üretim betiği: `python experiments/04_prompt_sam/compare_all_methods.py`)
