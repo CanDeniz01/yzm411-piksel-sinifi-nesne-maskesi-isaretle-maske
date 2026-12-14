@@ -1,0 +1,42 @@
+{
+  "method_key": "02_semantic",
+  "experiment_id": "D3_long400",
+  "split": "control",
+  "model_name": "deeplabv3_resnet50",
+  "params": {
+    "weights": "COCO_WITH_VOC_LABELS_V1",
+    "person_class_id": 15,
+    "input_long_edge": 400,
+    "num_parameters_million": 39.64,
+    "prediction_rule": "argmax over 21 classes == person, evaluated at original resolution",
+    "timing": "batch=1, float32, per-image median of 3 passes after warm-up",
+    "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "torch": "2.9.1+cu126",
+    "torchvision": "0.24.1+cu126"
+  },
+  "metrics": {
+    "num_images": 120,
+    "mean_iou": 0.796,
+    "mean_dice": 0.8811,
+    "mean_pixel_accuracy": 0.9534,
+    "mean_background_ratio": 0.8232,
+    "median_iou": 0.8322,
+    "pooled_iou": 0.7688,
+    "pooled_dice": 0.8693,
+    "mean_precision": 0.8294,
+    "mean_recall": 0.9523,
+    "mean_forward_ms": 37.96,
+    "mean_end_to_end_ms": 43.89,
+    "all_background_pixel_accuracy": 0.8232,
+    "all_background_iou": 0.0
+  },
+  "overlap_metrics": {
+    "num_images": 9,
+    "num_pairs": 10,
+    "mean_image_iou_overlap": 0.8307,
+    "mean_image_iou_no_overlap": 0.7932,
+    "mean_pair_region_iou": 0.8503,
+    "mean_component_iou_per_pedestrian": 0.3723,
+    "pairs_merged_into_one_component": 10
+  }
+}
