@@ -1,0 +1,200 @@
+{
+  "method_key": "04_sam",
+  "experiment_id": "D2_box",
+  "split": "control",
+  "model_name": "facebook/sam-vit-base",
+  "params": {
+    "model": "facebook/sam-vit-base",
+    "license": "Apache-2.0",
+    "mask_selection": "best_of_3",
+    "multimask_output": true,
+    "mask_threshold_logit": 0.0,
+    "prompt_source": "gerçek kutu (gerçek maske kullanılmadı)",
+    "three_point_rel_heights": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "device": "cuda",
+    "num_images": 120,
+    "prompt": "box"
+  },
+  "metrics": {
+    "num_instances": 309,
+    "mean_iou": 0.8983788996763754,
+    "median_iou": 0.923553,
+    "mean_dice": 0.9449343398058252,
+    "ratio_iou_ge_0_5": 1.0,
+    "mean_leak_ratio": 0.005863258899676376,
+    "mean_embed_sec_per_image": 0.361426561891669,
+    "mean_decode_sec_per_image": 0.010605377024996206
+  },
+  "overlap_metrics": {
+    "num_overlap_instances": 19,
+    "mean_iou_overlap": 0.8326568421052631,
+    "mean_iou_non_overlap": 0.9026848275862069,
+    "mean_leak_ratio_overlap": 0.08007847368421053,
+    "pairs": [
+      {
+        "image_id": "FudanPed00025",
+        "id_a": 1,
+        "id_b": 6,
+        "box_iou": 0.2806,
+        "instance_id": 1,
+        "iou": 0.60918
+      },
+      {
+        "image_id": "FudanPed00025",
+        "id_a": 1,
+        "id_b": 6,
+        "box_iou": 0.2806,
+        "instance_id": 6,
+        "iou": 0.830357
+      },
+      {
+        "image_id": "PennPed00007",
+        "id_a": 1,
+        "id_b": 2,
+        "box_iou": 0.2252,
+        "instance_id": 1,
+        "iou": 0.925725
+      },
+      {
+        "image_id": "PennPed00007",
+        "id_a": 1,
+        "id_b": 2,
+        "box_iou": 0.2252,
+        "instance_id": 2,
+        "iou": 0.940932
+      },
+      {
+        "image_id": "PennPed00008",
+        "id_a": 2,
+        "id_b": 3,
+        "box_iou": 0.2422,
+        "instance_id": 2,
+        "iou": 0.861595
+      },
+      {
+        "image_id": "PennPed00008",
+        "id_a": 2,
+        "id_b": 3,
+        "box_iou": 0.2422,
+        "instance_id": 3,
+        "iou": 0.622735
+      },
+      {
+        "image_id": "PennPed00008",
+        "id_a": 3,
+        "id_b": 4,
+        "box_iou": 0.2369,
+        "instance_id": 3,
+        "iou": 0.622735
+      },
+      {
+        "image_id": "PennPed00008",
+        "id_a": 3,
+        "id_b": 4,
+        "box_iou": 0.2369,
+        "instance_id": 4,
+        "iou": 0.874293
+      },
+      {
+        "image_id": "PennPed00034",
+        "id_a": 1,
+        "id_b": 4,
+        "box_iou": 0.503,
+        "instance_id": 1,
+        "iou": 0.524695
+      },
+      {
+        "image_id": "PennPed00034",
+        "id_a": 1,
+        "id_b": 4,
+        "box_iou": 0.503,
+        "instance_id": 4,
+        "iou": 0.823747
+      },
+      {
+        "image_id": "PennPed00035",
+        "id_a": 1,
+        "id_b": 3,
+        "box_iou": 0.2509,
+        "instance_id": 1,
+        "iou": 0.933459
+      },
+      {
+        "image_id": "PennPed00035",
+        "id_a": 1,
+        "id_b": 3,
+        "box_iou": 0.2509,
+        "instance_id": 3,
+        "iou": 0.916788
+      },
+      {
+        "image_id": "PennPed00057",
+        "id_a": 1,
+        "id_b": 2,
+        "box_iou": 0.43,
+        "instance_id": 1,
+        "iou": 0.651022
+      },
+      {
+        "image_id": "PennPed00057",
+        "id_a": 1,
+        "id_b": 2,
+        "box_iou": 0.43,
+        "instance_id": 2,
+        "iou": 0.903045
+      },
+      {
+        "image_id": "PennPed00058",
+        "id_a": 3,
+        "id_b": 4,
+        "box_iou": 0.2376,
+        "instance_id": 3,
+        "iou": 0.952219
+      },
+      {
+        "image_id": "PennPed00058",
+        "id_a": 3,
+        "id_b": 4,
+        "box_iou": 0.2376,
+        "instance_id": 4,
+        "iou": 0.906479
+      },
+      {
+        "image_id": "PennPed00066",
+        "id_a": 1,
+        "id_b": 3,
+        "box_iou": 0.2558,
+        "instance_id": 1,
+        "iou": 0.952791
+      },
+      {
+        "image_id": "PennPed00066",
+        "id_a": 1,
+        "id_b": 3,
+        "box_iou": 0.2558,
+        "instance_id": 3,
+        "iou": 0.881799
+      },
+      {
+        "image_id": "PennPed00090",
+        "id_a": 1,
+        "id_b": 2,
+        "box_iou": 0.2254,
+        "instance_id": 1,
+        "iou": 0.872442
+      },
+      {
+        "image_id": "PennPed00090",
+        "id_a": 1,
+        "id_b": 2,
+        "box_iou": 0.2254,
+        "instance_id": 2,
+        "iou": 0.837177
+      }
+    ]
+  }
+}
